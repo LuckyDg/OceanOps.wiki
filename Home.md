@@ -4,3 +4,5 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de Navegación
 [Explicacion del Proyecto](./proyecto)
+[Arquitectura](./Arquitectura)
+[Docuemntacion](./Documentacion)
