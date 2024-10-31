@@ -3,4 +3,4 @@
 Aquí podrás encontrar todas las secciones para poder implementar tu proyecto de manera rápida y simple.
 
 ## Índice de Navegación
-[Explicacion del Proyecto](/proyecto)
+[Explicacion del Proyecto](./proyecto)
